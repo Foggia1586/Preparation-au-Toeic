@@ -1,5 +1,5 @@
 /* TOEIC Prep — service worker : enregistre toute l’application (pages, questions, voix) pour un usage hors connexion */
-const VERSION='453b523941';
+const VERSION='25133bedc1';
 const CACHE='toeic-prep-'+VERSION;
 const CORE=["index.html","manifest.webmanifest","bank.json","audio.json","changelog.json"];      // petits fichiers, téléchargés à chaque nouvelle version
 const ASSETS=["fonts/jost-latin-400-normal.woff2?v=f94cffda16","fonts/jost-latin-500-normal.woff2?v=98dce4f076","fonts/jost-latin-600-normal.woff2?v=d0487d6845","fonts/jost-latin-700-normal.woff2?v=81da4d7112","fonts/jost-latin-800-normal.woff2?v=37856c7d54","fonts/jost-latin-500-italic.woff2?v=5fb920767c","fonts/jost-latin-600-italic.woff2?v=ad4337db37","fonts/jost-latin-700-italic.woff2?v=148710d218","fonts/jost-latin-800-italic.woff2?v=f5565ea0a6","sky.jpg?v=76c9da225e","sky-m.jpg?v=0bdff6586f","icons/icon-192.png?v=18735d1be6","icons/icon-512.png?v=8c8a60f951","icons/icon-maskable-512.png?v=aa35f66768","icons/favicon-32.png?v=d297625cf4","icons/apple-touch-icon-ac3af2354c.png"];  // fichiers dont le nom contient une empreinte : réutilisés d’une version à l’autre
